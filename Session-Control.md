@@ -47,11 +47,11 @@ If you start getting `401 Unauthorized`s it means your session expired. Since yo
 
 ```javascript
 // Remember a few lines ago when you were logging in? That stuff you received is good for something after all...
-// token -> that token
-// refresh -> that refresh
-POST     /core/session/refresh?token={token}
+POST     /core/session
 {
-    refresh : '6ba7b810-9dad-11d1-80b4-00c04fd430c8'
+    token : 'f47ac10b-58cc-4372-a567-0e02b2c3d479',
+    refresh : '6ba7b810-9dad-11d1-80b4-00c04fd430c8',
+    expires : 600
 }
 ```
 ```javascript
