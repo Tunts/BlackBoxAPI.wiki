@@ -22,7 +22,7 @@
 Before doing anything with the APIs you must login, here is how to do so:
 
 ```javascript
-POST    /core/session
+POST    /api/1.0/core/session
 {
     username : 'myuser',
     password : 'mypass'
@@ -47,7 +47,7 @@ If you start getting `401 Unauthorized`s it means your session expired. Since yo
 
 ```javascript
 // Remember a few lines ago when you were logging in? That stuff you received is good for something after all...
-POST     /core/session
+POST     /api/1.0/core/session
 {
     token : 'f47ac10b-58cc-4372-a567-0e02b2c3d479',
     refresh : '6ba7b810-9dad-11d1-80b4-00c04fd430c8',
@@ -71,7 +71,7 @@ POST     /core/session
 When you no longer need a session the safest thing to do is to destroy it. This is the equivalent of a Log log out and is a very nice thing to do in order to keep your data safe.
 
 ```
-DELETE  /core/session/{token}
+DELETE  /api/1.0/core/session/{token}
 ```
 ```javascript
 204 No content // Your session is gone. Bye bye
