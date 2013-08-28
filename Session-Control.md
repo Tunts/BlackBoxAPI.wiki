@@ -17,7 +17,7 @@
 };
 ```
 
-##Logging in##
+##Log in##
 
 Before doing anything with the APIs you must login, here is how to do so:
 
