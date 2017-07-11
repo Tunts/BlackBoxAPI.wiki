@@ -1,4 +1,4 @@
-###Objects###
+### Objects
 
 ```javascript
 // Session
@@ -17,7 +17,7 @@
 };
 ```
 
-##Log in##
+## Log in
 
 Before doing anything with the APIs you must login, here is how to do so:
 
@@ -40,7 +40,7 @@ POST    /api/1.0/core/session
 401 Unauthorized // Wrong username/password?
 ```
 
-##Keep it fresh##
+## Keep it fresh
 
 Every once in a while your session will expire, that keeps your data safe so we can sleep at night.
 If you start getting `401 Unauthorized`s it means your session expired. Since you know exactly when that's gonna happen you could be smart and prevent it!
@@ -66,7 +66,7 @@ POST     /api/1.0/core/session
 401 Unauthorized // Maybe the session you're trying to refresh is too long gone or wasn't valid to begin with
 ```
 
-##Keep it safe##
+## Keep it safe
 
 When you no longer need a session the safest thing to do is to destroy it. This is the equivalent of a Log log out and is a very nice thing to do in order to keep your data safe.
 
